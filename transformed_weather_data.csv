@@ -1,0 +1,17 @@
+City,Temperature (C),Humidity (%),Weather,Feels-Like (C),Weather Category,Temperature Range
+London,6.77,83,overcast clouds,5.109999999999999,Cloudy,Moderate
+Manchester,5.77,74,overcast clouds,4.289999999999999,Cloudy,Moderate
+Cardiff,6.06,80,overcast clouds,4.459999999999999,Cloudy,Moderate
+Paris,5.09,82,overcast clouds,3.45,Cloudy,Moderate
+Moscow,-2.74,71,overcast clouds,-4.16,Cloudy,Cold
+Greenland,9.61,97,fog,7.67,Other,Moderate
+Tiksi,-32.16,99,broken clouds,-34.13999999999999,Cloudy,Cold
+Managua,31.69,45,few clouds,30.790000000000003,Cloudy,Hot
+New York,15.08,95,mist,13.18,Other,Moderate
+Toronto,3.79,85,overcast clouds,2.09,Cloudy,Cold
+Montreal,2.57,96,mist,0.6499999999999999,Other,Cold
+Cairo,19.42,77,clear sky,17.880000000000003,Clear,Moderate
+Damascus,14.06,35,overcast clouds,13.360000000000001,Cloudy,Moderate
+Beirut,17.41,63,broken clouds,16.15,Cloudy,Moderate
+Tehran,4.84,60,haze,3.6399999999999997,Other,Cold
+Dubai,23.96,43,clear sky,23.1,Clear,Moderate

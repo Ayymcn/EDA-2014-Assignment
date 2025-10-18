@@ -1,0 +1,17 @@
+City,Temperature (C),Humidity (%),Weather
+London,6.77,83,overcast clouds
+Manchester,5.77,74,overcast clouds
+Cardiff,6.06,80,overcast clouds
+Paris,5.09,82,overcast clouds
+Moscow,-2.74,71,overcast clouds
+Greenland,9.61,97,fog
+Tiksi,-32.16,99,broken clouds
+Managua,31.69,45,few clouds
+New York,15.08,95,mist
+Toronto,3.79,85,overcast clouds
+Montreal,2.57,96,mist
+Cairo,19.42,77,clear sky
+Damascus,14.06,35,overcast clouds
+Beirut,17.41,63,broken clouds
+Tehran,4.84,60,haze
+Dubai,23.96,43,clear sky
